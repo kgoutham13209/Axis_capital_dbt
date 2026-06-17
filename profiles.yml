@@ -1,0 +1,13 @@
+Axis_capital_dbt:
+  outputs:
+    dev:
+      account: USCOCVL-CZ91277
+      database: RAW
+      password: Goutham@8050813209
+      role: ACCOUNTADMIN
+      schema: staging
+      threads: 1
+      type: snowflake
+      user: GOUTHAMHONG
+      warehouse: COMPUTE_WH
+  target: dev
